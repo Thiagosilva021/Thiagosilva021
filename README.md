@@ -161,15 +161,15 @@ Meu objetivo profissional é iniciar minha carreira na área de desenvolvimento 
 
 No curto prazo, quero:
 
-* 💼 Conseguir uma oportunidade de estágio em desenvolvimento
-* 🐍 Aprofundar meus conhecimentos em Python
-* 🔌 Desenvolver APIs cada vez mais completas
-* 🗄️ Melhorar meus conhecimentos em bancos de dados
-* 🔐 Aprender mais sobre segurança de aplicações
-* 🧪 Aprender testes automatizados
-* 🐳 Conhecer Docker
-* ☁️ Evoluir meus conhecimentos em deploy e cloud
-* 📈 Construir projetos cada vez mais próximos de aplicações reais
+* 💼 Conseguir uma oportunidade de estágio em desenvolvimento.
+* 🐍 Aprofundar meus conhecimentos em Python.
+* 🔌 Desenvolver APIs cada vez mais completas.
+* 🗄️ Melhorar meus conhecimentos em bancos de dados.
+* 🔐 Aprender mais sobre segurança de aplicações.
+* 🧪 Aprender testes automatizados.
+* 🐳 Conhecer Docker.
+* ☁️ Evoluir meus conhecimentos em deploy e cloud.
+* 📈 Construir projetos cada vez mais próximos de aplicações reais.
 
 ---
 
