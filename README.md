@@ -4,15 +4,13 @@
 
 Olá! Eu sou **Thiago**, estudante de **Ciência da Computação** e desenvolvedor em formação, com foco em **desenvolvimento Backend utilizando Python**.
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento de aplicações web, APIs REST, bancos de dados e boas práticas de programação. Meu objetivo é transformar conhecimento teórico em projetos reais e evoluir constantemente como desenvolvedor.
-
 ---
 
 ## 🚀 Sobre mim
 
 * 🎓 Estudante de **Ciência da Computação**
 * 🐍 Foco principal em **Python**
-* 🌐 Desenvolvimento Web com **Flask**
+* 🌐 Desenvolvimento Web com **Django** e **Flask** 
 * 🔌 Desenvolvimento de **APIs REST**
 * 🗄️ Experiência com **SQLite, Flask-SQLAlchemy, MySQL e PostgreSQL**
 * 🔐 Interesse em autenticação e segurança de aplicações
@@ -130,6 +128,7 @@ Atualmente estou focado em fortalecer minha base de programação e desenvolvime
 * HTTP
 * APIs REST
 * JSON
+* Django
 * Flask
 * Autenticação
 * CRUD
