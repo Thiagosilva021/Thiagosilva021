@@ -1,200 +1,152 @@
-# 👨‍💻 Thiago Da Silva Carpanez
+<!--
+  README de perfil — Thiago Silva Carpanez
+  Repositório especial: Thiagosilva021/Thiagosilva021
+-->
 
-### Ciência da Computação | Backend Python
+<div align="center">
 
-Olá! Eu sou **Thiago**, estudante de **Ciência da Computação** e desenvolvedor em formação, com foco em **desenvolvimento Backend utilizando Python**.
+# Olá! Eu sou o Thiago 👋
 
----
+### Estudante de Ciência da Computação | Desenvolvedor Python com foco em Backend
 
-## 🚀 Sobre mim
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thiagosilva021)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-carpanez/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagosilvacarpanez7@gmail.com)
 
-* 🎓 Estudante de **Ciência da Computação**
-* 🐍 Foco principal em **Python**
-* 🌐 Desenvolvimento Web com **Django** e **Flask** 
-* 🔌 Desenvolvimento de **APIs REST**
-* 🗄️ Experiência com **SQLite, Flask-SQLAlchemy, MySQL e PostgreSQL**
-* 🔐 Interesse em autenticação e segurança de aplicações
-* 📚 Atualmente aprofundando meus conhecimentos em Python e desenvolvimento de software
-* 💼 Buscando minha primeira oportunidade como **Estagiário em Desenvolvimento de Software / Backend**
-
-> 💡 Minha principal meta é construir uma base sólida em programação e transformar cada projeto em uma oportunidade de aprendizado.
+</div>
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 👨‍💻 Sobre mim
 
-### Linguagens
+Sou estudante do **6º período de Ciência da Computação** e desenvolvedor em formação, com foco principal em **desenvolvimento Backend com Python**.
+
+Gosto de transformar o que estudo em projetos práticos, explorando desde a lógica de programação e modelagem de dados até a construção de aplicações web e APIs.
+
+Além do Backend, também tenho interesse em **Análise de Dados** e **Inteligência Artificial**, áreas nas quais busco ampliar meus conhecimentos e desenvolver projetos.
+
+- 🐍 Linguagem principal: **Python**
+- ⚙️ Foco atual: **Backend, APIs REST e desenvolvimento web**
+- 🗄️ Estudos em bancos de dados relacionais e SQL
+- 📊 Interesse em análise e visualização de dados
+- 🤖 Interesse em Inteligência Artificial e suas aplicações
+- 🎓 Graduação em andamento em Ciência da Computação
+- 💼 Em busca da primeira oportunidade como **Estagiário em Desenvolvimento de Software**, especialmente Backend
+
+---
+
+## 🧰 Tecnologias e ferramentas
+
+As tecnologias abaixo representam ferramentas que utilizo em projetos ou que fazem parte dos meus estudos atuais.
+
+### Linguagens e desenvolvimento web
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
-### Backend
+### Backend e APIs
 
 <p>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API"/>
 </p>
 
-### Banco de Dados
+### Dados e bancos de dados
 
 <p>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
 ### Ferramentas
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
 </p>
 
 ---
 
-# 📌 Projetos em destaque
+## 🚀 Projetos em destaque
 
-## 📷 SnapBoard
+### 📌 [SnapBoard](https://github.com/Thiagosilva021/SnapBoard)
 
-Uma aplicação web inspirada em plataformas de compartilhamento de imagens, desenvolvida para praticar conceitos de **Backend, Frontend, autenticação, banco de dados e desenvolvimento web**.
+Aplicação web de compartilhamento e descoberta de imagens, inspirada em redes sociais como o Pinterest. O projeto foi desenvolvido com Python e Flask, com foco em autenticação, persistência de dados, segurança e integração entre Backend e Frontend.
 
-### Principais funcionalidades
+**Principais recursos:**
+- Cadastro, login e gerenciamento de sessão de usuários.
+- Proteção de rotas e formulários, hash de senhas com bcrypt e proteção CSRF.
+- Criação de postagens com upload e validação de imagens.
+- Feed paginado, curtidas e busca de usuários.
+- Sistema de seguidores e edição de perfil.
+- Interface responsiva com tema claro e escuro.
 
-* 👤 Criação e autenticação de usuários
-* 🔐 Sistema de login
-* 📝 Criação e gerenciamento de publicações
-* 🖼️ Upload de imagens
-* 🗑️ Exclusão de publicações
-* 🔎 Pesquisa de usuários
-* 👥 Sistema de seguir usuários
-* 👤 Perfis de usuários
-* 📱 Interface responsiva e mobile-first
-* 🌙 Modo escuro
-* 🔒 Controle de acesso às funcionalidades do usuário
+**Stack:** Python · Flask · Flask-SQLAlchemy · Flask-Login · Flask-WTF · SQLite · HTML · CSS · JavaScript
 
-### Tecnologias
+<sub>Status: em desenvolvimento, com funcionalidades principais implementadas.</sub>
 
-`Python` `Flask` `SQLite` `Flask-SQLAlchemy` `Flask-WTF` `HTML` `CSS` `JavaScript`
+### 🛒 [E-commerce REST API](https://github.com/Thiagosilva021/ecommerce-backend-flask)
 
-> 🚧 Projeto em evolução contínua.
+API REST para um sistema de e-commerce, criada para praticar arquitetura Backend, autenticação, operações CRUD e relacionamento entre entidades.
 
----
+**Principais recursos:**
+- Autenticação e controle de acesso de usuários.
+- Cadastro, consulta, atualização e exclusão de produtos.
+- Operações de carrinho de compras e finalização de compra.
+- Endpoints REST e comunicação por JSON.
+- Persistência de dados com ORM.
 
-## 🛒 E-commerce REST API
+**Stack:** Python · Flask · Flask-SQLAlchemy · Flask-Login · Flask-CORS · SQLite
 
-API REST desenvolvida em **Python e Flask**, criada para praticar conceitos de desenvolvimento Backend e arquitetura de APIs.
+### 📊 [Busca por CEP com Python](https://github.com/Thiagosilva021/Busca-por-CEP)
 
-### Funcionalidades
+Script que lê uma lista de CEPs de uma planilha Excel, consulta a API ViaCEP e organiza os dados de endereço em uma nova aba da planilha.
 
-* 👤 Autenticação de usuários
-* 📦 Gerenciamento de produtos
-* 🛒 Operações de carrinho
-* 🔌 Endpoints REST
-* 📄 Respostas em JSON
-* 🗄️ Persistência de dados
-* 🔐 Validação de informações
-* ⚠️ Tratamento de erros HTTP
+**Principais recursos:**
+- Leitura de dados de planilhas Excel.
+- Requisições HTTP para consumo de API externa.
+- Processamento de respostas JSON.
+- Organização e gravação dos resultados em planilha.
 
-### Tecnologias
-
-`Python` `Flask` `Flask-SQLAlchemy` `SQLite` `REST API` `JSON`
+**Stack:** Python · Pandas · HTTP · JSON · OpenPyXL · ViaCEP
 
 ---
 
-# 📚 O que estou estudando
+## 📚 Atualmente estudando
 
-Atualmente estou focado em fortalecer minha base de programação e desenvolvimento Backend.
+- **Python:** aprofundamento da linguagem, orientação a objetos, organização de projetos e boas práticas.
+- **Backend:** Django, Flask, APIs REST, autenticação, validação e tratamento de erros.
+- **Banco de dados:** SQL, modelagem relacional, relacionamentos e ORM.
+- **Análise de Dados:** Pandas, manipulação de dados e fundamentos de análise.
+- **Fundamentos de Engenharia de Software:** Git, testes automatizados, estruturas de dados e algoritmos.
 
-### Python
-
-* Variáveis e tipos de dados
-* Condicionais
-* Estruturas de repetição
-* Funções
-* Listas, tuplas, conjuntos e dicionários
-* Matrizes
-* List Comprehension
-* Programação Orientada a Objetos
-* Manipulação de arquivos
-* Tratamento de exceções
-* Bibliotecas e módulos
-* Automação com Python
-
-### Desenvolvimento Web
-
-* HTTP
-* APIs REST
-* JSON
-* Django
-* Flask
-* Autenticação
-* CRUD
-* Banco de dados
-* Integração Frontend + Backend
-
-### Banco de Dados
-
-* SQLite
-* SQL
-* Modelagem básica
-* Relacionamentos
-* ORM com SQLAlchemy
-
-### Em evolução
-
-* JavaScript
-* Git e GitHub
-* Estruturas de dados
-* Algoritmos
-* Boas práticas de desenvolvimento
-* Segurança de aplicações
+Também estou explorando os fundamentos de Inteligência Artificial e buscando entender como aplicar essas ferramentas em projetos reais.
 
 ---
 
-# 🎯 Objetivos
+## 🎯 Objetivo profissional
 
-Meu objetivo profissional é iniciar minha carreira na área de desenvolvimento de software e continuar evoluindo principalmente em **Backend**.
+Meu objetivo é iniciar minha carreira como desenvolvedor de software, contribuindo com projetos reais e evoluindo continuamente como profissional.
 
-No curto prazo, quero:
-
-* 💼 Conseguir uma oportunidade de estágio em desenvolvimento.
-* 🐍 Aprofundar meus conhecimentos em Python.
-* 🔌 Desenvolver APIs cada vez mais completas.
-* 🗄️ Melhorar meus conhecimentos em bancos de dados.
-* 🔐 Aprender mais sobre segurança de aplicações.
-* 🧪 Aprender testes automatizados.
-* 🐳 Conhecer Docker.
-* ☁️ Evoluir meus conhecimentos em deploy e cloud.
-* 📈 Construir projetos cada vez mais próximos de aplicações reais.
+Neste momento, busco uma oportunidade de **estágio em Desenvolvimento de Software**, com preferência por Backend Python. Quero aprofundar minha experiência na construção de APIs, integração com bancos de dados, boas práticas, testes e desenvolvimento de aplicações.
 
 ---
 
-# 🌱 Minha evolução
+## 📫 Vamos conversar?
 
-Este perfil representa minha jornada na programação.
+Estou aberto a oportunidades de estágio, projetos colaborativos e conexões com pessoas da área de tecnologia.
 
-Estou constantemente criando projetos, estudando novas tecnologias e tentando transformar conceitos aprendidos durante a faculdade e meus estudos em aplicações práticas.
+<div align="center">
 
-> **"O objetivo não é saber tudo. É continuar evoluindo."**
+[![LinkedIn](https://img.shields.io/badge/Conecte--se_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-carpanez/)
+[![Email](https://img.shields.io/badge/Envie_um_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagosilvacarpanez7@gmail.com)
+[![GitHub](https://img.shields.io/badge/Veja_meus_repositórios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thiagosilva021)
 
----
-
-# 📫 Contato
-
-<p>
-  <a href="mailto:[thiagosilvacarpanez7@gmail.com](mailto:thiagosilvacarpanez7@gmail.com)">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/thiago-carpanez/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/Thiagosilva021">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
+</div>
