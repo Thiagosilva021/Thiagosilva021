@@ -19,7 +19,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante do **6º período de Ciência da Computação** e desenvolvedor em formação, com foco principal em **desenvolvimento Backend com Python**.
+Sou estudante do **de Ciência da Computação** e desenvolvedor em formação, com foco principal em **desenvolvimento Backend com Python**.
 
 Gosto de transformar o que estudo em projetos práticos, explorando desde a lógica de programação e modelagem de dados até a construção de aplicações web e APIs.
 
